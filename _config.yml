@@ -24,7 +24,7 @@ plugins:
   - jemoji
 
 # Paginate V1
-paginate: 256
+paginate: 20
 paginate_path: '/page/:num/'
 
 jekyll-archives:
